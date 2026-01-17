@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://b6pfr4t36as8g"]
+
+[ext_resource type="Script" uid="uid://d0onx3uhao1qg" path="res://src/scripts/dice/6sideddie.gd" id="1_d61fi"]
+[ext_resource type="PackedScene" uid="uid://x42je1odne6v" path="res://src/scenes/6_sided_die_model.tscn" id="1_mjvkj"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_d61fi"]
+points = PackedVector3Array(0.08, 0.08, 0.08, 0.08, 0.08, -0.08, -0.08, 0.08, 0.08, 0.08, -0.08, 0.08, 0.08, -0.08, -0.08, -0.08, 0.08, -0.08, -0.08, -0.08, 0.08, -0.08, -0.08, -0.08)
+
+[node name="SixSidedDie" type="RigidBody3D"]
+script = ExtResource("1_d61fi")
+
+[node name="6_sided_die" parent="." instance=ExtResource("1_mjvkj")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+
+[node name="Sides" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.8, 0)
+
+[node name="Chicken" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+
+[node name="Deer" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.8)
+
+[node name="Gourd" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0)
+
+[node name="Fish" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 0)
+
+[node name="Crab" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.8)
+
+[node name="Shrimp" type="Node3D" parent="Sides"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(10, 0, 0, 0, -1.1920929e-06, 9.999999, 0, -9.999999, -1.1920929e-06, 0.8, 0.8, 0)
+shape = SubResource("ConvexPolygonShape3D_d61fi")
+
+[editable path="6_sided_die"]

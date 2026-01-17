@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://x42je1odne6v"]
+
+[ext_resource type="PackedScene" uid="uid://cltrrj4xw4udt" path="res://assets/models/basic_6_die/6_sided_die.fbx" id="1_uprsw"]
+
+[node name="6_sided_die" instance=ExtResource("1_uprsw")]

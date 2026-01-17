@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dmncowvyq50kc"]
+
+[ext_resource type="Texture2D" uid="uid://dk4dxkx3o8qvw" path="res://assets/models/basic_6_die/dice_default.png" id="1_uqt3c"]
+
+[resource]
+resource_name = "default"
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_uqt3c")
+texture_filter = 0
